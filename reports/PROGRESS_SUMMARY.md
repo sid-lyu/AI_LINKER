@@ -502,6 +502,26 @@ MolFormer/Uni-Mol 没有超过 Chemprop/CAMV；8,095 条标签的瓶颈是**标�
 
 报告：`reports/SMALL_LIBRARY_CONVERGENCE.md`；封端排序：`results/predictions/capped_ultrashrunk_ranked.csv`。
 
+### 3.21 下一代模型原型：CLEAVER + PIR（2026-12-07）
+
+**CLEAVER（Cleavage-Aware Assembly Model）**：
+
+- assembly graph + cleavage-site tokens + transformer；四个头（solubility/release/stability/cleavage type）；
+- AqSolDB valid RMSE 1.109，**test RMSE 1.359**（不如 Chemprop 1.006 / MOSAIC 1.004）；
+- release 0.9975、stability 1.000、cleavage 1.000——但都是规则标签，属于规则复现；
+- 结论：**负结果**；cleavage-aware 表示没有改善溶解度，规则标签太容易。
+
+**PIR（Physics-Informed Release Model）**：
+
+- Morgan + mechanistic features（linkage one-hot、酯/酰胺/碳酸酯计数、位阻/电子/邻近基团）；
+- random/scaffold split 全部 1.000（规则标签饱和）；
+- leave-one-architecture-out：Holdout C 中 Morgan 0.850、mechanistic 0.001、hybrid 0.850；Holdout F 中 Morgan 1.000、mechanistic 0.000、hybrid 0.077；
+- 结论：**负结果**；机理特征没有改善 OOD，反而在未见 linkage 组合上误导。
+
+两个原型都说明：**规则弱标签无法验证“机理感知模型”；需要真实水解/释放标签和更硬的 cleavage 任务。**
+
+报告：`reports/CLEAVER_PROTOTYPE.md`、`reports/PIR_PROTOTYPE.md`、`reports/NEXT_GEN_MODELS.md`。
+
 ## 4. 当前候选决策
 
 ### 4.1 第一梯队（建议优先看）

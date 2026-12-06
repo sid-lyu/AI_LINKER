@@ -239,4 +239,5 @@ CAP-0021 是 **USR-0021 的 N-乙酰封端版本**：
 - 质疑与 AI 角色：`reports/DEFENSE_AND_AI_ROLE.md`
 - 模型设计思路：`reports/MODEL_DESIGN_RATIONALE.md`
 - 下一代模型：`reports/NEXT_GEN_MODELS.md`
+- CLEAVER/PIR 原型：`reports/CLEAVER_PROTOTYPE.md`、`reports/PIR_PROTOTYPE.md`
 - 总进展：`reports/PROGRESS_SUMMARY.md`

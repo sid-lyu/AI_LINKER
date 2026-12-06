@@ -3,6 +3,19 @@
 **Date:** 2026-12-07  
 > 目标：跳出“多视图 GNN / 多任务 GNN / 蒸馏”这些已经被大量文章用过的组合，提出几个**问题驱动**的新模型。它们不是已训练好的结果，而是设计提案；每个都写清楚动机、架构、训练信号、创新点和验证方式。
 
+## Prototype results (2026-12-07)
+
+Two of the proposals were prototyped:
+
+- **CLEAVER**: test solubility RMSE **1.359** (worse than Chemprop 1.006 / MOSAIC 1.004);
+  release/stability/cleavage metrics ~1.0 because labels are rules.
+  **Negative result** — see `reports/CLEAVER_PROTOTYPE.md`.
+- **PIR**: random/scaffold splits saturated at 1.0; architecture-held-out not improved
+  by mechanistic features (hurt on C/F). **Negative result** — see `reports/PIR_PROTOTYPE.md`.
+
+Conclusion: the current rule labels are too easy/deterministic to validate either model;
+they need real release/stability labels and harder cleavage tasks.
+
 ---
 
 ## 0. 为什么现有模型不够
