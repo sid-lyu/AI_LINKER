@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+
+# Data / large files
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+library/*.sdf
+library/*.smi
+library/*.csv
+library/*.pkl
+models/*
+!models/.gitkeep
+results/*
+!results/figures/
+results/figures/*
+!results/figures/.gitkeep
+handoff/*
+!handoff/.gitkeep
+
+# Logs / local env
+*.log
+env/miniforge3/
+.DS_Store

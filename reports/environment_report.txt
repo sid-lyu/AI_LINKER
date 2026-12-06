@@ -1,0 +1,54 @@
+# Environment report
+
+Mon Nov 30 02:17:01 KST 2026
+
+## Python
+Python 3.11.18
+
+## Key packages
+chemprop                  2.3.1
+lightgbm                  4.7.0
+matplotlib                3.11.2
+numpy                     2.4.6
+optuna                    5.1.0
+pandas                    3.1.1
+pymoo                     0.6.2
+rdkit                     2026.9.2
+scikit-learn              1.9.1
+seaborn                   0.13.2
+shap                      0.51.0
+torch                     2.15.0
+umap-learn                0.6.0
+xgboost                   3.2.0
+
+## GPU
+NVIDIA GeForce RTX 3080 Ti, 12288 MiB, 591.44
+
+## Smoke test
+Python: 3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]
+------------------------------------------------------------
+[OK]      rdkit: 2026.09.2
+[OK]      numpy: 2.4.6
+[OK]      pandas: 3.1.1
+[OK]      sklearn: 1.9.1
+[OK]      matplotlib: 3.11.2
+[OK]      seaborn: 0.13.2
+[OK]      torch: 2.15.0+cu132
+[OK]      chemprop: 2.3.1
+[OK]      pymoo: 0.6.2
+[OK]      optuna: 5.1.0
+[OK]      shap: 0.51.0
+------------------------------------------------------------
+CUDA available: True
+GPU: NVIDIA GeForce RTX 3080 Ti
+CUDA runtime: 13.2
+------------------------------------------------------------
+MSA-2 canonical: COc1cc2cc(C(=O)CCC(=O)O)sc2cc1OC
+MW: 294.33
+cLogP: 2.97
+TPSA: 72.83
+------------------------------------------------------------
+Esterification product: CCOC(=O)CCC(=O)c1cc2cc(OC)c(OC)cc2s1
+Reaction smoke test: OK
+------------------------------------------------------------
+Core imports OK: True
