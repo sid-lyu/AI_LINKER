@@ -237,4 +237,5 @@ CAP-0021 是 **USR-0021 的 N-乙酰封端版本**：
 - 封端与小样本收敛：`reports/CAPPED_ULTRASHRUNK_RANKING.md`、`SMALL_LIBRARY_CONVERGENCE.md`
 - Plan B：`reports/PLAN_B_HANDOFF.md`
 - 质疑与 AI 角色：`reports/DEFENSE_AND_AI_ROLE.md`
+- 模型设计思路：`reports/MODEL_DESIGN_RATIONALE.md`
 - 总进展：`reports/PROGRESS_SUMMARY.md`
