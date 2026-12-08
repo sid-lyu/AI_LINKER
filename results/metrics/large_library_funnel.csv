@@ -1,0 +1,7 @@
+stage,n,fraction_of_all
+All enumerated conjugates,94783,1.0
+Broad developability filter,54431,0.5742696475106296
+Strict precision filter (A only),3709,0.03913148982412458
+Cheap rules top 1% of broad,544,0.005739425846407056
+Cheap rules top 0.1% of broad,54,0.000569722418577171
+Final synthesis review (top 100),100,0.00105504151588365

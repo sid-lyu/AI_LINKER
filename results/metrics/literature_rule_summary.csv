@@ -1,0 +1,8 @@
+rule,evidence,confidence
+PEG/hydrophilic linker improves aqueous solubility,EZN-2208 400–1000x; CL2A-SN-38 ≥50 mM; zovodotin 50 mM; Mal-PEG8 50 mM,high
+ALogP alone is insufficient,deruxtecan ALogP 0.29 but insoluble; CL2A-SN-38 highly soluble,high
+Ester linkers hydrolyze fast,SAProsomes k 24–199 ×10^-3 min^-1; ~90% in 30 min with esterase,high
+Carbonate/carbamate more stable than ester,US10016411 10-OH carbamate t1/2 100–1000 h; CL2A ~79% at 24 h,medium
+β-glucuronide linkers are plasma-stable,MAC glucuronide SN38 ~80% intact at 7 d; t1/2 ~81 d,medium
+MSA-2 ester prodrugs are feasible but context-dependent,γ-butyrolactone and alkanolamine esters water-soluble; esterase-triggered,medium
+No public whole-conjugate MSA-2–SN38 solubility data,searched Europe PMC/patents; only analog/linker-payload data,high

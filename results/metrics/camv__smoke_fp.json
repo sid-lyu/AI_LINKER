@@ -1,0 +1,25 @@
+{
+  "variant": "whole_desc",
+  "pretrained": null,
+  "use_fp": true,
+  "seed": 0,
+  "loss": "mse",
+  "distill_csv": null,
+  "distill_weight": 0.1,
+  "best_epoch": 2,
+  "valid": {
+    "rmse": 1.2236390074956542,
+    "mae": 0.9319266010404054,
+    "r2": 0.7175615666818447,
+    "spearman": 0.8487344734844889,
+    "n": 935
+  },
+  "test": {
+    "rmse": 1.2626094029569526,
+    "mae": 0.9128717762552734,
+    "r2": 0.7025644906877142,
+    "spearman": 0.8469421667750114,
+    "n": 950
+  },
+  "run": "/downloads/MY_WORKSPACE/WORKS/AI_LINKER/models/camv/_smoke_fp.pt"
+}

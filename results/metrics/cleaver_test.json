@@ -1,0 +1,128 @@
+{
+  "test": {
+    "sol_rmse": 1.3589115142822266,
+    "cleavage_acc": 0.9924212205823694
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.435096867767772,
+      "aq_sol_rmse": 1.332208275794983,
+      "aq_cleavage_acc": 0.9829161700437028,
+      "vir_release_acc": 0.9641666666666666,
+      "vir_release_f1": 0.9341015352247021,
+      "vir_stability_acc": 0.9991666666666666,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 2,
+      "loss": 5993.158109046153,
+      "aq_sol_rmse": 1.2989510297775269,
+      "aq_cleavage_acc": 0.9880810488676997,
+      "vir_release_acc": 0.9966666666666667,
+      "vir_release_f1": 0.9963394299530534,
+      "vir_stability_acc": 0.9991666666666666,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 3,
+      "loss": 5.381647017797675,
+      "aq_sol_rmse": 1.2433141469955444,
+      "aq_cleavage_acc": 0.9896702423520064,
+      "vir_release_acc": 0.9966666666666667,
+      "vir_release_f1": 0.9963394299530534,
+      "vir_stability_acc": 0.9991666666666666,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 4,
+      "loss": 0.6496876050631626,
+      "aq_sol_rmse": 1.1916370391845703,
+      "aq_cleavage_acc": 0.991259435836313,
+      "vir_release_acc": 0.9966666666666667,
+      "vir_release_f1": 0.9963394299530534,
+      "vir_stability_acc": 0.9991666666666666,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 5,
+      "loss": 0.9112616204732813,
+      "aq_sol_rmse": 1.4011766910552979,
+      "aq_cleavage_acc": 0.9904648390941597,
+      "vir_release_acc": 0.9975,
+      "vir_release_f1": 0.9969629083538593,
+      "vir_stability_acc": 1.0,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 6,
+      "loss": 0.5487146519674577,
+      "aq_sol_rmse": 1.2511667013168335,
+      "aq_cleavage_acc": 0.9920540325784665,
+      "vir_release_acc": 0.9975,
+      "vir_release_f1": 0.9969629083538593,
+      "vir_stability_acc": 1.0,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 7,
+      "loss": 0.5510972389502322,
+      "aq_sol_rmse": 1.1922019720077515,
+      "aq_cleavage_acc": 0.9944378228049265,
+      "vir_release_acc": 0.9975,
+      "vir_release_f1": 0.9969629083538593,
+      "vir_stability_acc": 1.0,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 8,
+      "loss": 0.4856646953152109,
+      "aq_sol_rmse": 1.2265753746032715,
+      "aq_cleavage_acc": 0.9817242749304728,
+      "vir_release_acc": 0.9975,
+      "vir_release_f1": 0.9969629083538593,
+      "vir_stability_acc": 1.0,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 9,
+      "loss": 0.40860768863214136,
+      "aq_sol_rmse": 1.14065420627594,
+      "aq_cleavage_acc": 0.9952324195470799,
+      "vir_release_acc": 0.9975,
+      "vir_release_f1": 0.9969629083538593,
+      "vir_stability_acc": 1.0,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 10,
+      "loss": 0.3911170079913774,
+      "aq_sol_rmse": 1.1225351095199585,
+      "aq_cleavage_acc": 0.9956297179181566,
+      "vir_release_acc": 0.9975,
+      "vir_release_f1": 0.9969629083538593,
+      "vir_stability_acc": 1.0,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 11,
+      "loss": 0.36940124425273085,
+      "aq_sol_rmse": 1.1626179218292236,
+      "aq_cleavage_acc": 0.9932459276916965,
+      "vir_release_acc": 0.9975,
+      "vir_release_f1": 0.9969629083538593,
+      "vir_stability_acc": 1.0,
+      "vir_cleavage_acc": 1.0
+    },
+    {
+      "epoch": 12,
+      "loss": 0.3487196544426306,
+      "aq_sol_rmse": 1.108826994895935,
+      "aq_cleavage_acc": 0.9952324195470799,
+      "vir_release_acc": 0.9975,
+      "vir_release_f1": 0.9969629083538593,
+      "vir_stability_acc": 1.0,
+      "vir_cleavage_acc": 1.0
+    }
+  ]
+}

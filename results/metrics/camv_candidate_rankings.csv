@@ -1,0 +1,5 @@
+library,n,spearman_camv_vs_chemprop,top50_overlap,top35_overlap
+pilot,207,0.9909514996049399,0.94,
+expanded,8214,0.9808543304796167,0.82,
+beam,2000,0.9776541822355275,0.78,
+mini,35,0.9753501400560224,,1.0

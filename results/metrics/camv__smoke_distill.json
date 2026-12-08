@@ -1,0 +1,24 @@
+{
+  "variant": "full",
+  "pretrained": "models/camv/pretrained_encoder.pt",
+  "seed": 0,
+  "loss": "mse",
+  "distill_csv": "data/processed/_camv_distill_smoke.csv",
+  "distill_weight": 0.2,
+  "best_epoch": 1,
+  "valid": {
+    "rmse": 1.261548699308399,
+    "mae": 0.9681198901017791,
+    "r2": 0.6997899630612904,
+    "spearman": 0.8389767271008124,
+    "n": 935
+  },
+  "test": {
+    "rmse": 1.2833174614364544,
+    "mae": 0.9537690191006698,
+    "r2": 0.6927280023047908,
+    "spearman": 0.8400085680713167,
+    "n": 950
+  },
+  "run": "/downloads/MY_WORKSPACE/WORKS/AI_LINKER/models/camv/_smoke_distill.pt"
+}

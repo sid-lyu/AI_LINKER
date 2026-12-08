@@ -1,0 +1,21 @@
+{
+  "variant": "whole_desc",
+  "pretrained": null,
+  "seed": 0,
+  "best_epoch": 23,
+  "valid": {
+    "rmse": 1.0444867367152721,
+    "mae": 0.7541109030376275,
+    "r2": 0.7942105878144261,
+    "spearman": 0.893517705965082,
+    "n": 935
+  },
+  "test": {
+    "rmse": 1.0857381075331394,
+    "mae": 0.776400464163246,
+    "r2": 0.7800596362118327,
+    "spearman": 0.890841085969792,
+    "n": 950
+  },
+  "run": "/downloads/MY_WORKSPACE/WORKS/AI_LINKER/models/camv/whole_desc_seed0.pt"
+}

@@ -1,0 +1,6 @@
+model,dataset,auc,accuracy,balanced_accuracy,positives,negatives,pairwise
+aqsoldb_classifier,AqSolDB_test,0.9849940930570702,0.9494219653179191,0.9140312613595056,524,168,
+aqsoldb_classifier,lit_benchmark,0.6875,0.75,,4,4,0.6875
+aqsoldb_regression,lit_benchmark,0.6875,,,4,4,0.6875
+merged_negatives_classifier,AqSolDB_test,0.9808592330061796,0.9291907514450867,,524,168,
+merged_negatives_classifier,lit_benchmark,0.6875,,,4,4,0.6875

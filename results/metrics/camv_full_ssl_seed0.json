@@ -1,0 +1,21 @@
+{
+  "variant": "full",
+  "pretrained": "models/camv/pretrained_encoder.pt",
+  "seed": 0,
+  "best_epoch": 25,
+  "valid": {
+    "rmse": 1.0365397211947363,
+    "mae": 0.7391425145595519,
+    "r2": 0.7973301872323204,
+    "spearman": 0.8933621271470453,
+    "n": 935
+  },
+  "test": {
+    "rmse": 1.1040629444026333,
+    "mae": 0.7626929387013108,
+    "r2": 0.772572778935977,
+    "spearman": 0.8854601868826456,
+    "n": 950
+  },
+  "run": "/downloads/MY_WORKSPACE/WORKS/AI_LINKER/models/camv/full_ssl_seed0.pt"
+}

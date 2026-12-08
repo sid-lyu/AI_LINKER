@@ -1,0 +1,25 @@
+{
+  "variant": "whole_desc",
+  "pretrained": null,
+  "use_fp": true,
+  "seed": 0,
+  "loss": "mse",
+  "distill_csv": null,
+  "distill_weight": 0.1,
+  "best_epoch": 23,
+  "valid": {
+    "rmse": 1.0393825763425704,
+    "mae": 0.7205273259820307,
+    "r2": 0.7962169621244141,
+    "spearman": 0.8949924639698279,
+    "n": 935
+  },
+  "test": {
+    "rmse": 1.1014930411627943,
+    "mae": 0.7319447565163503,
+    "r2": 0.7736303014819038,
+    "spearman": 0.887638119026851,
+    "n": 950
+  },
+  "run": "/downloads/MY_WORKSPACE/WORKS/AI_LINKER/models/camv/whole_desc_fp_seed0.pt"
+}

@@ -1,0 +1,24 @@
+{
+  "variant": "full",
+  "pretrained": "models/camv/pretrained_encoder.pt",
+  "seed": 0,
+  "loss": "mse",
+  "distill_csv": "data/processed/camv_virtual_distill.csv",
+  "distill_weight": 0.2,
+  "best_epoch": 35,
+  "valid": {
+    "rmse": 1.0447749905809895,
+    "mae": 0.7515398765463797,
+    "r2": 0.7940969860291478,
+    "spearman": 0.8888315647966353,
+    "n": 935
+  },
+  "test": {
+    "rmse": 1.0554876957070112,
+    "mae": 0.7437268793147366,
+    "r2": 0.7921446885793209,
+    "spearman": 0.8903558437209848,
+    "n": 950
+  },
+  "run": "/downloads/MY_WORKSPACE/WORKS/AI_LINKER/models/camv/full_ssl_distill_w02.pt"
+}

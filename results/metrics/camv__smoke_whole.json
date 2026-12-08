@@ -1,0 +1,21 @@
+{
+  "variant": "whole",
+  "pretrained": null,
+  "seed": 0,
+  "best_epoch": 2,
+  "valid": {
+    "rmse": 1.579387393436764,
+    "mae": 1.2161867328144995,
+    "r2": 0.529462216924855,
+    "spearman": 0.7544607262321233,
+    "n": 935
+  },
+  "test": {
+    "rmse": 1.5949776362713144,
+    "mae": 1.2611800023761903,
+    "r2": 0.5253603960117866,
+    "spearman": 0.7669968112287124,
+    "n": 950
+  },
+  "run": "/downloads/MY_WORKSPACE/WORKS/AI_LINKER/models/camv/_smoke_whole.pt"
+}

@@ -1,0 +1,4 @@
+pair,inchikey_overlap,parent_inchikey_overlap,scaffold_overlap
+train-valid,0,0,0
+train-test,0,0,0
+valid-test,0,0,0

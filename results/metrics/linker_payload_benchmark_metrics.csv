@@ -1,0 +1,7 @@
+model,n_soluble,n_insoluble,auc,pairwise_accuracy
+chemprop,4,4,0.9375,0.9375
+xgboost,4,4,0.6875,0.6875
+esol,4,4,0.6875,0.6875
+tpsa,4,4,0.6875,0.6875
+clogp,4,4,0.625,0.625
+mw,4,4,0.375,0.375

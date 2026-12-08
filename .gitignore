@@ -16,10 +16,7 @@ library/*.csv
 library/*.pkl
 models/*
 !models/.gitkeep
-results/*
-!results/figures/
-results/figures/*
-!results/figures/.gitkeep
+# results/ is tracked (predictions, metrics, figures)
 handoff/*
 !handoff/.gitkeep
 
